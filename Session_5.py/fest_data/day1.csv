@@ -1,0 +1,131 @@
+reg_id,student_id,event,college,ticket_inr,paid
+R001,S001,Gaming,Crestview University,500,No
+R002,S002,Music,Zenith Academy,500,No
+R003,S003,Quiz,Pinnacle Institute,500,Yes
+R004,S004,Music,Apex Institute of Tech,100,Yes
+R005,S005,Music,Zenith Academy,400,No
+R006,S006,Coding,Pinnacle Institute,300,Yes
+R007,S007,Quiz,Delta Polytechnic,300,No
+R008,S008,Quiz,Zenith Academy,500,Yes
+R009,S009,Quiz,Apex Institute of Tech,250,Yes
+R010,S010,Music,Pinnacle Institute,350,Yes
+R011,S011,Gaming,Pinnacle Institute,150,Yes
+R012,S012,Quiz,Pinnacle Institute,350,No
+R013,S013,Music,Delta Polytechnic,150,No
+R014,S014,Coding,Zenith Academy,350,No
+R015,S015,Gaming,Delta Polytechnic,400,Yes
+R016,S016,Coding,Beacon College of Engg,100,No
+R017,S017,Gaming,Beacon College of Engg,100,No
+R018,S018,Music,Zenith Academy,500,No
+R019,S019,Dance,Delta Polytechnic,50,Yes
+R020,S020,Gaming,Apex Institute of Tech,450,Yes
+R021,S021,Coding,Pinnacle Institute,100,Yes
+R022,S022,Music,Pinnacle Institute,100,No
+R023,S023,Gaming,Zenith Academy,200,No
+R024,S024,Dance,Beacon College of Engg,200,No
+R025,S025,Dance,Beacon College of Engg,50,Yes
+R026,S026,Quiz,Pinnacle Institute,450,Yes
+R027,S027,Quiz,Zenith Academy,250,No
+R028,S028,Coding,Delta Polytechnic,200,Yes
+R029,S029,Gaming,Beacon College of Engg,250,Yes
+R030,S030,Gaming,Delta Polytechnic,0,Yes
+R031,S031,Quiz,Beacon College of Engg,200,Yes
+R032,S032,Gaming,Beacon College of Engg,400,No
+R033,S033,Gaming,Crestview University,450,Yes
+R034,S034,Dance,Beacon College of Engg,50,Yes
+R035,S035,Quiz,Apex Institute of Tech,0,Yes
+R036,S036,Music,Zenith Academy,450,Yes
+R037,S037,Quiz,Zenith Academy,500,No
+R038,S038,Music,Delta Polytechnic,400,No
+R039,S039,Dance,Beacon College of Engg,450,Yes
+R040,S040,Coding,Apex Institute of Tech,400,Yes
+R041,S041,Gaming,Delta Polytechnic,400,Yes
+R042,S042,Dance,Crestview University,250,Yes
+R043,S043,Gaming,Delta Polytechnic,350,Yes
+R044,S044,Coding,Delta Polytechnic,500,Yes
+R045,S045,Coding,Beacon College of Engg,0,No
+R046,S046,Dance,Crestview University,450,Yes
+R047,S047,Coding,Delta Polytechnic,150,No
+R048,S048,Music,Apex Institute of Tech,0,No
+R049,S049,Coding,Apex Institute of Tech,350,Yes
+R050,S050,Gaming,Zenith Academy,0,No
+R051,S051,Gaming,Crestview University,100,No
+R052,S052,Gaming,Crestview University,150,No
+R053,S053,Gaming,Zenith Academy,350,No
+R054,S054,Music,Delta Polytechnic,250,No
+R055,S055,Quiz,Crestview University,450,No
+R056,S056,Dance,Apex Institute of Tech,300,Yes
+R057,S057,Gaming,Apex Institute of Tech,350,No
+R058,S058,Coding,Beacon College of Engg,50,No
+R059,S059,Gaming,Crestview University,450,No
+R060,S060,Coding,Delta Polytechnic,500,Yes
+R061,S061,Coding,Zenith Academy,350,No
+R062,S062,Gaming,Zenith Academy,100,Yes
+R063,S063,Music,Delta Polytechnic,300,No
+R064,S064,Coding,Pinnacle Institute,100,Yes
+R065,S065,Coding,Beacon College of Engg,300,Yes
+R066,S066,Gaming,Zenith Academy,500,No
+R067,S067,Coding,Crestview University,50,No
+R068,S068,Coding,Beacon College of Engg,450,Yes
+R069,S069,Gaming,Crestview University,250,No
+R070,S070,Gaming,Apex Institute of Tech,100,Yes
+R071,S071,Dance,Beacon College of Engg,100,Yes
+R072,S072,Music,Zenith Academy,400,Yes
+R073,S073,Music,Beacon College of Engg,300,Yes
+R074,S074,Coding,Beacon College of Engg,200,Yes
+R075,S075,Music,Beacon College of Engg,450,No
+R076,S076,Coding,Pinnacle Institute,300,Yes
+R077,S077,Dance,Beacon College of Engg,400,Yes
+R078,S078,Gaming,Crestview University,0,No
+R079,S079,Gaming,Apex Institute of Tech,300,Yes
+R080,S080,Gaming,Delta Polytechnic,250,No
+R081,S081,Music,Beacon College of Engg,450,No
+R082,S082,Dance,Zenith Academy,400,No
+R083,S083,Music,Beacon College of Engg,0,Yes
+R084,S084,Music,Zenith Academy,150,Yes
+R085,S085,Dance,Crestview University,400,Yes
+R086,S086,Dance,Zenith Academy,150,No
+R087,S087,Dance,Delta Polytechnic,450,Yes
+R088,S088,Dance,Apex Institute of Tech,100,No
+R089,S089,Gaming,Zenith Academy,400,Yes
+R090,S090,Quiz,Zenith Academy,50,No
+R091,S091,Quiz,Apex Institute of Tech,150,Yes
+R092,S092,Dance,Delta Polytechnic,250,Yes
+R093,S093,Quiz,Beacon College of Engg,50,Yes
+R094,S094,Quiz,Zenith Academy,350,No
+R095,S095,Dance,Apex Institute of Tech,350,No
+R096,S096,Quiz,Crestview University,0,Yes
+R097,S097,Music,Apex Institute of Tech,100,Yes
+R098,S098,Coding,Crestview University,450,No
+R099,S099,Coding,Delta Polytechnic,400,No
+R100,S100,Dance,Beacon College of Engg,200,No
+R101,S101,Gaming,Apex Institute of Tech,250,Yes
+R102,S102,Dance,Pinnacle Institute,150,No
+R103,S103,Gaming,Zenith Academy,450,Yes
+R104,S104,Coding,Delta Polytechnic,50,No
+R105,S105,Dance,Apex Institute of Tech,500,Yes
+R106,S106,Music,Zenith Academy,350,No
+R107,S107,Quiz,Apex Institute of Tech,500,No
+R108,S108,Gaming,Crestview University,250,No
+R109,S109,Quiz,Apex Institute of Tech,200,No
+R110,S110,Quiz,Pinnacle Institute,400,No
+R111,S111,Dance,Apex Institute of Tech,0,Yes
+R112,S112,Quiz,Apex Institute of Tech,200,No
+R113,S113,Music,Pinnacle Institute,250,No
+R114,S114,Quiz,Delta Polytechnic,200,No
+R115,S115,Dance,Apex Institute of Tech,250,Yes
+R116,S116,Music,Pinnacle Institute,250,No
+R117,S117,Coding,Zenith Academy,300,Yes
+R118,S118,Quiz,Crestview University,150,No
+R119,S119,Dance,Crestview University,500,No
+R120,S120,Coding,Apex Institute of Tech,350,Yes
+R121,S121,Coding,Delta Polytechnic,300,No
+R122,S122,Gaming,Delta Polytechnic,400,Yes
+R123,S123,Music,Zenith Academy,300,Yes
+R124,S124,Quiz,Apex Institute of Tech,100,No
+R125,S125,Dance,Crestview University,100,Yes
+R126,S126,Gaming,Delta Polytechnic,350,No
+R127,S127,Music,Apex Institute of Tech,200,No
+R128,S128,Gaming,Delta Polytechnic,150,Yes
+R129,S129,Music,Pinnacle Institute,350,Yes
+R130,S130,Music,Delta Polytechnic,250,Yes

@@ -1,0 +1,7 @@
+group,mean_default_rate,group_type
+Business,0.11814345991561181,employment
+Salaried,0.1191919191919192,employment
+Self-employed,0.12617702448210924,employment
+1,0.12525252525252525,city_tier
+2,0.10153256704980843,city_tier
+3,0.13871635610766045,city_tier

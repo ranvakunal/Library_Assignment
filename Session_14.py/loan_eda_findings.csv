@@ -1,0 +1,6 @@
+finding,evidence
+Lower credit scores are strongly associated with higher default rates,"Correlation(credit_score, defaulted) = -0.152; mean default rate when credit_score < 650 = 0.214 vs 0.074 when >= 650"
+Loans that exceed 10× monthly income have elevated default probability,Mean default rate when loan > 10× income = 0.196 vs 0.101 otherwise
+Default rate varies by employment type,Business: 0.118; Salaried: 0.119; Self-employed: 0.126
+Default rate shows modest variation across city tiers,Tier 1: 0.125; Tier 2: 0.102; Tier 3: 0.139
+Overall portfolio default rate and key numeric ranges,Overall default rate = 0.121; income range 15138-149832; loan amount range 50917-799450; credit score range 550-850

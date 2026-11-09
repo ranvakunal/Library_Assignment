@@ -1,0 +1,401 @@
+reg_id,student_id,event,college,ticket_inr,paid,venue,day,budget_inr
+R001,S001,Gaming,Crestview University,500,No,Gaming Lounge,2,40000
+R002,S002,Music,Zenith Academy,500,No,Open Amphitheatre,3,60000
+R003,S003,Quiz,Pinnacle Institute,500,Yes,Seminar Hall,2,25000
+R004,S004,Music,Apex Institute of Tech,100,Yes,Open Amphitheatre,3,60000
+R005,S005,Music,Zenith Academy,400,No,Open Amphitheatre,3,60000
+R006,S006,Coding,Pinnacle Institute,300,Yes,Tech Lab 1,1,35000
+R007,S007,Quiz,Delta Polytechnic,300,No,Seminar Hall,2,25000
+R008,S008,Quiz,Zenith Academy,500,Yes,Seminar Hall,2,25000
+R009,S009,Quiz,Apex Institute of Tech,250,Yes,Seminar Hall,2,25000
+R010,S010,Music,Pinnacle Institute,350,Yes,Open Amphitheatre,3,60000
+R011,S011,Gaming,Pinnacle Institute,150,Yes,Gaming Lounge,2,40000
+R012,S012,Quiz,Pinnacle Institute,350,No,Seminar Hall,2,25000
+R013,S013,Music,Delta Polytechnic,150,No,Open Amphitheatre,3,60000
+R014,S014,Coding,Zenith Academy,350,No,Tech Lab 1,1,35000
+R015,S015,Gaming,Delta Polytechnic,400,Yes,Gaming Lounge,2,40000
+R016,S016,Coding,Beacon College of Engg,100,No,Tech Lab 1,1,35000
+R017,S017,Gaming,Beacon College of Engg,100,No,Gaming Lounge,2,40000
+R018,S018,Music,Zenith Academy,500,No,Open Amphitheatre,3,60000
+R019,S019,Dance,Delta Polytechnic,50,Yes,Main Auditorium,1,50000
+R020,S020,Gaming,Apex Institute of Tech,450,Yes,Gaming Lounge,2,40000
+R021,S021,Coding,Pinnacle Institute,100,Yes,Tech Lab 1,1,35000
+R022,S022,Music,Pinnacle Institute,100,No,Open Amphitheatre,3,60000
+R023,S023,Gaming,Zenith Academy,200,No,Gaming Lounge,2,40000
+R024,S024,Dance,Beacon College of Engg,200,No,Main Auditorium,1,50000
+R025,S025,Dance,Beacon College of Engg,50,Yes,Main Auditorium,1,50000
+R026,S026,Quiz,Pinnacle Institute,450,Yes,Seminar Hall,2,25000
+R027,S027,Quiz,Zenith Academy,250,No,Seminar Hall,2,25000
+R028,S028,Coding,Delta Polytechnic,200,Yes,Tech Lab 1,1,35000
+R029,S029,Gaming,Beacon College of Engg,250,Yes,Gaming Lounge,2,40000
+R030,S030,Gaming,Delta Polytechnic,0,Yes,Gaming Lounge,2,40000
+R031,S031,Quiz,Beacon College of Engg,200,Yes,Seminar Hall,2,25000
+R032,S032,Gaming,Beacon College of Engg,400,No,Gaming Lounge,2,40000
+R033,S033,Gaming,Crestview University,450,Yes,Gaming Lounge,2,40000
+R034,S034,Dance,Beacon College of Engg,50,Yes,Main Auditorium,1,50000
+R035,S035,Quiz,Apex Institute of Tech,0,Yes,Seminar Hall,2,25000
+R036,S036,Music,Zenith Academy,450,Yes,Open Amphitheatre,3,60000
+R037,S037,Quiz,Zenith Academy,500,No,Seminar Hall,2,25000
+R038,S038,Music,Delta Polytechnic,400,No,Open Amphitheatre,3,60000
+R039,S039,Dance,Beacon College of Engg,450,Yes,Main Auditorium,1,50000
+R040,S040,Coding,Apex Institute of Tech,400,Yes,Tech Lab 1,1,35000
+R041,S041,Gaming,Delta Polytechnic,400,Yes,Gaming Lounge,2,40000
+R042,S042,Dance,Crestview University,250,Yes,Main Auditorium,1,50000
+R043,S043,Gaming,Delta Polytechnic,350,Yes,Gaming Lounge,2,40000
+R044,S044,Coding,Delta Polytechnic,500,Yes,Tech Lab 1,1,35000
+R045,S045,Coding,Beacon College of Engg,0,No,Tech Lab 1,1,35000
+R046,S046,Dance,Crestview University,450,Yes,Main Auditorium,1,50000
+R047,S047,Coding,Delta Polytechnic,150,No,Tech Lab 1,1,35000
+R048,S048,Music,Apex Institute of Tech,0,No,Open Amphitheatre,3,60000
+R049,S049,Coding,Apex Institute of Tech,350,Yes,Tech Lab 1,1,35000
+R050,S050,Gaming,Zenith Academy,0,No,Gaming Lounge,2,40000
+R051,S051,Gaming,Crestview University,100,No,Gaming Lounge,2,40000
+R052,S052,Gaming,Crestview University,150,No,Gaming Lounge,2,40000
+R053,S053,Gaming,Zenith Academy,350,No,Gaming Lounge,2,40000
+R054,S054,Music,Delta Polytechnic,250,No,Open Amphitheatre,3,60000
+R055,S055,Quiz,Crestview University,450,No,Seminar Hall,2,25000
+R056,S056,Dance,Apex Institute of Tech,300,Yes,Main Auditorium,1,50000
+R057,S057,Gaming,Apex Institute of Tech,350,No,Gaming Lounge,2,40000
+R058,S058,Coding,Beacon College of Engg,50,No,Tech Lab 1,1,35000
+R059,S059,Gaming,Crestview University,450,No,Gaming Lounge,2,40000
+R060,S060,Coding,Delta Polytechnic,500,Yes,Tech Lab 1,1,35000
+R061,S061,Coding,Zenith Academy,350,No,Tech Lab 1,1,35000
+R062,S062,Gaming,Zenith Academy,100,Yes,Gaming Lounge,2,40000
+R063,S063,Music,Delta Polytechnic,300,No,Open Amphitheatre,3,60000
+R064,S064,Coding,Pinnacle Institute,100,Yes,Tech Lab 1,1,35000
+R065,S065,Coding,Beacon College of Engg,300,Yes,Tech Lab 1,1,35000
+R066,S066,Gaming,Zenith Academy,500,No,Gaming Lounge,2,40000
+R067,S067,Coding,Crestview University,50,No,Tech Lab 1,1,35000
+R068,S068,Coding,Beacon College of Engg,450,Yes,Tech Lab 1,1,35000
+R069,S069,Gaming,Crestview University,250,No,Gaming Lounge,2,40000
+R070,S070,Gaming,Apex Institute of Tech,100,Yes,Gaming Lounge,2,40000
+R071,S071,Dance,Beacon College of Engg,100,Yes,Main Auditorium,1,50000
+R072,S072,Music,Zenith Academy,400,Yes,Open Amphitheatre,3,60000
+R073,S073,Music,Beacon College of Engg,300,Yes,Open Amphitheatre,3,60000
+R074,S074,Coding,Beacon College of Engg,200,Yes,Tech Lab 1,1,35000
+R075,S075,Music,Beacon College of Engg,450,No,Open Amphitheatre,3,60000
+R076,S076,Coding,Pinnacle Institute,300,Yes,Tech Lab 1,1,35000
+R077,S077,Dance,Beacon College of Engg,400,Yes,Main Auditorium,1,50000
+R078,S078,Gaming,Crestview University,0,No,Gaming Lounge,2,40000
+R079,S079,Gaming,Apex Institute of Tech,300,Yes,Gaming Lounge,2,40000
+R080,S080,Gaming,Delta Polytechnic,250,No,Gaming Lounge,2,40000
+R081,S081,Music,Beacon College of Engg,450,No,Open Amphitheatre,3,60000
+R082,S082,Dance,Zenith Academy,400,No,Main Auditorium,1,50000
+R083,S083,Music,Beacon College of Engg,0,Yes,Open Amphitheatre,3,60000
+R084,S084,Music,Zenith Academy,150,Yes,Open Amphitheatre,3,60000
+R085,S085,Dance,Crestview University,400,Yes,Main Auditorium,1,50000
+R086,S086,Dance,Zenith Academy,150,No,Main Auditorium,1,50000
+R087,S087,Dance,Delta Polytechnic,450,Yes,Main Auditorium,1,50000
+R088,S088,Dance,Apex Institute of Tech,100,No,Main Auditorium,1,50000
+R089,S089,Gaming,Zenith Academy,400,Yes,Gaming Lounge,2,40000
+R090,S090,Quiz,Zenith Academy,50,No,Seminar Hall,2,25000
+R091,S091,Quiz,Apex Institute of Tech,150,Yes,Seminar Hall,2,25000
+R092,S092,Dance,Delta Polytechnic,250,Yes,Main Auditorium,1,50000
+R093,S093,Quiz,Beacon College of Engg,50,Yes,Seminar Hall,2,25000
+R094,S094,Quiz,Zenith Academy,350,No,Seminar Hall,2,25000
+R095,S095,Dance,Apex Institute of Tech,350,No,Main Auditorium,1,50000
+R096,S096,Quiz,Crestview University,0,Yes,Seminar Hall,2,25000
+R097,S097,Music,Apex Institute of Tech,100,Yes,Open Amphitheatre,3,60000
+R098,S098,Coding,Crestview University,450,No,Tech Lab 1,1,35000
+R099,S099,Coding,Delta Polytechnic,400,No,Tech Lab 1,1,35000
+R100,S100,Dance,Beacon College of Engg,200,No,Main Auditorium,1,50000
+R101,S101,Gaming,Apex Institute of Tech,250,Yes,Gaming Lounge,2,40000
+R102,S102,Dance,Pinnacle Institute,150,No,Main Auditorium,1,50000
+R103,S103,Gaming,Zenith Academy,450,Yes,Gaming Lounge,2,40000
+R104,S104,Coding,Delta Polytechnic,50,No,Tech Lab 1,1,35000
+R105,S105,Dance,Apex Institute of Tech,500,Yes,Main Auditorium,1,50000
+R106,S106,Music,Zenith Academy,350,No,Open Amphitheatre,3,60000
+R107,S107,Quiz,Apex Institute of Tech,500,No,Seminar Hall,2,25000
+R108,S108,Gaming,Crestview University,250,No,Gaming Lounge,2,40000
+R109,S109,Quiz,Apex Institute of Tech,200,No,Seminar Hall,2,25000
+R110,S110,Quiz,Pinnacle Institute,400,No,Seminar Hall,2,25000
+R111,S111,Dance,Apex Institute of Tech,0,Yes,Main Auditorium,1,50000
+R112,S112,Quiz,Apex Institute of Tech,200,No,Seminar Hall,2,25000
+R113,S113,Music,Pinnacle Institute,250,No,Open Amphitheatre,3,60000
+R114,S114,Quiz,Delta Polytechnic,200,No,Seminar Hall,2,25000
+R115,S115,Dance,Apex Institute of Tech,250,Yes,Main Auditorium,1,50000
+R116,S116,Music,Pinnacle Institute,250,No,Open Amphitheatre,3,60000
+R117,S117,Coding,Zenith Academy,300,Yes,Tech Lab 1,1,35000
+R118,S118,Quiz,Crestview University,150,No,Seminar Hall,2,25000
+R119,S119,Dance,Crestview University,500,No,Main Auditorium,1,50000
+R120,S120,Coding,Apex Institute of Tech,350,Yes,Tech Lab 1,1,35000
+R121,S121,Coding,Delta Polytechnic,300,No,Tech Lab 1,1,35000
+R122,S122,Gaming,Delta Polytechnic,400,Yes,Gaming Lounge,2,40000
+R123,S123,Music,Zenith Academy,300,Yes,Open Amphitheatre,3,60000
+R124,S124,Quiz,Apex Institute of Tech,100,No,Seminar Hall,2,25000
+R125,S125,Dance,Crestview University,100,Yes,Main Auditorium,1,50000
+R126,S126,Gaming,Delta Polytechnic,350,No,Gaming Lounge,2,40000
+R127,S127,Music,Apex Institute of Tech,200,No,Open Amphitheatre,3,60000
+R128,S128,Gaming,Delta Polytechnic,150,Yes,Gaming Lounge,2,40000
+R129,S129,Music,Pinnacle Institute,350,Yes,Open Amphitheatre,3,60000
+R130,S130,Music,Delta Polytechnic,250,Yes,Open Amphitheatre,3,60000
+R131,S131,Quiz,Crestview University,50,Yes,Seminar Hall,2,25000
+R132,S132,Music,Beacon College of Engg,150,No,Open Amphitheatre,3,60000
+R133,S133,Gaming,Zenith Academy,500,No,Gaming Lounge,2,40000
+R134,S134,Music,Zenith Academy,150,Yes,Open Amphitheatre,3,60000
+R135,S135,Quiz,Crestview University,250,No,Seminar Hall,2,25000
+R136,S136,Quiz,Delta Polytechnic,250,No,Seminar Hall,2,25000
+R137,S137,Gaming,Apex Institute of Tech,0,No,Gaming Lounge,2,40000
+R138,S138,Coding,Delta Polytechnic,350,No,Tech Lab 1,1,35000
+R139,S139,Coding,Crestview University,250,Yes,Tech Lab 1,1,35000
+R140,S140,Music,Zenith Academy,100,Yes,Open Amphitheatre,3,60000
+R141,S141,Dance,Delta Polytechnic,400,No,Main Auditorium,1,50000
+R142,S142,Music,Zenith Academy,50,Yes,Open Amphitheatre,3,60000
+R143,S143,Gaming,Apex Institute of Tech,500,Yes,Gaming Lounge,2,40000
+R144,S144,Gaming,Zenith Academy,350,Yes,Gaming Lounge,2,40000
+R145,S145,Gaming,Zenith Academy,450,No,Gaming Lounge,2,40000
+R146,S146,Gaming,Beacon College of Engg,100,No,Gaming Lounge,2,40000
+R147,S147,Gaming,Beacon College of Engg,200,No,Gaming Lounge,2,40000
+R148,S148,Quiz,Pinnacle Institute,250,Yes,Seminar Hall,2,25000
+R149,S149,Coding,Beacon College of Engg,450,No,Tech Lab 1,1,35000
+R150,S150,Gaming,Zenith Academy,250,No,Gaming Lounge,2,40000
+R151,S151,Dance,Crestview University,150,Yes,Main Auditorium,1,50000
+R152,S152,Dance,Zenith Academy,100,No,Main Auditorium,1,50000
+R153,S153,Dance,Crestview University,150,No,Main Auditorium,1,50000
+R154,S154,Dance,Crestview University,0,Yes,Main Auditorium,1,50000
+R155,S155,Quiz,Beacon College of Engg,150,Yes,Seminar Hall,2,25000
+R156,S156,Dance,Delta Polytechnic,0,Yes,Main Auditorium,1,50000
+R157,S157,Gaming,Apex Institute of Tech,0,No,Gaming Lounge,2,40000
+R158,S158,Music,Beacon College of Engg,450,No,Open Amphitheatre,3,60000
+R159,S159,Dance,Beacon College of Engg,250,No,Main Auditorium,1,50000
+R160,S160,Quiz,Delta Polytechnic,200,Yes,Seminar Hall,2,25000
+R161,S161,Quiz,Apex Institute of Tech,500,Yes,Seminar Hall,2,25000
+R162,S162,Dance,Zenith Academy,150,No,Main Auditorium,1,50000
+R163,S163,Music,Pinnacle Institute,500,No,Open Amphitheatre,3,60000
+R164,S164,Dance,Pinnacle Institute,100,Yes,Main Auditorium,1,50000
+R165,S165,Quiz,Zenith Academy,0,Yes,Seminar Hall,2,25000
+R166,S166,Coding,Beacon College of Engg,250,Yes,Tech Lab 1,1,35000
+R167,S167,Gaming,Apex Institute of Tech,50,Yes,Gaming Lounge,2,40000
+R168,S168,Quiz,Beacon College of Engg,350,No,Seminar Hall,2,25000
+R169,S169,Dance,Crestview University,450,Yes,Main Auditorium,1,50000
+R170,S170,Gaming,Beacon College of Engg,200,No,Gaming Lounge,2,40000
+R171,S171,Dance,Beacon College of Engg,300,No,Main Auditorium,1,50000
+R172,S172,Dance,Zenith Academy,450,No,Main Auditorium,1,50000
+R173,S173,Coding,Zenith Academy,50,Yes,Tech Lab 1,1,35000
+R174,S174,Gaming,Zenith Academy,350,Yes,Gaming Lounge,2,40000
+R175,S175,Gaming,Pinnacle Institute,50,Yes,Gaming Lounge,2,40000
+R176,S176,Coding,Crestview University,150,Yes,Tech Lab 1,1,35000
+R177,S177,Quiz,Zenith Academy,0,No,Seminar Hall,2,25000
+R178,S178,Dance,Apex Institute of Tech,200,Yes,Main Auditorium,1,50000
+R179,S179,Music,Pinnacle Institute,400,Yes,Open Amphitheatre,3,60000
+R180,S180,Dance,Delta Polytechnic,0,No,Main Auditorium,1,50000
+R181,S181,Dance,Apex Institute of Tech,400,Yes,Main Auditorium,1,50000
+R182,S182,Quiz,Apex Institute of Tech,500,No,Seminar Hall,2,25000
+R183,S183,Dance,Zenith Academy,350,No,Main Auditorium,1,50000
+R184,S184,Coding,Delta Polytechnic,250,No,Tech Lab 1,1,35000
+R185,S185,Coding,Delta Polytechnic,300,No,Tech Lab 1,1,35000
+R186,S186,Gaming,Pinnacle Institute,100,No,Gaming Lounge,2,40000
+R187,S187,Music,Delta Polytechnic,0,No,Open Amphitheatre,3,60000
+R188,S188,Dance,Crestview University,200,No,Main Auditorium,1,50000
+R189,S189,Dance,Zenith Academy,50,No,Main Auditorium,1,50000
+R190,S190,Quiz,Delta Polytechnic,200,Yes,Seminar Hall,2,25000
+R191,S191,Coding,Pinnacle Institute,350,Yes,Tech Lab 1,1,35000
+R192,S192,Music,Crestview University,500,Yes,Open Amphitheatre,3,60000
+R193,S193,Gaming,Beacon College of Engg,400,Yes,Gaming Lounge,2,40000
+R194,S194,Coding,Beacon College of Engg,50,No,Tech Lab 1,1,35000
+R195,S195,Gaming,Crestview University,100,Yes,Gaming Lounge,2,40000
+R196,S196,Quiz,Pinnacle Institute,100,No,Seminar Hall,2,25000
+R197,S197,Quiz,Crestview University,0,Yes,Seminar Hall,2,25000
+R198,S198,Dance,Zenith Academy,350,Yes,Main Auditorium,1,50000
+R199,S199,Music,Zenith Academy,250,Yes,Open Amphitheatre,3,60000
+R200,S200,Gaming,Beacon College of Engg,350,No,Gaming Lounge,2,40000
+R201,S201,Coding,Delta Polytechnic,500,Yes,Tech Lab 1,1,35000
+R202,S202,Quiz,Pinnacle Institute,400,No,Seminar Hall,2,25000
+R203,S203,Dance,Beacon College of Engg,200,No,Main Auditorium,1,50000
+R204,S204,Dance,Delta Polytechnic,100,Yes,Main Auditorium,1,50000
+R205,S205,Gaming,Delta Polytechnic,200,Yes,Gaming Lounge,2,40000
+R206,S206,Quiz,Zenith Academy,200,Yes,Seminar Hall,2,25000
+R207,S207,Music,Apex Institute of Tech,200,No,Open Amphitheatre,3,60000
+R208,S208,Quiz,Apex Institute of Tech,100,Yes,Seminar Hall,2,25000
+R209,S209,Gaming,Crestview University,500,No,Gaming Lounge,2,40000
+R210,S210,Gaming,Zenith Academy,450,No,Gaming Lounge,2,40000
+R211,S211,Quiz,Delta Polytechnic,150,Yes,Seminar Hall,2,25000
+R212,S212,Gaming,Pinnacle Institute,400,Yes,Gaming Lounge,2,40000
+R213,S213,Quiz,Apex Institute of Tech,450,No,Seminar Hall,2,25000
+R214,S214,Coding,Delta Polytechnic,400,No,Tech Lab 1,1,35000
+R215,S215,Quiz,Apex Institute of Tech,50,No,Seminar Hall,2,25000
+R216,S216,Quiz,Apex Institute of Tech,350,Yes,Seminar Hall,2,25000
+R217,S217,Gaming,Apex Institute of Tech,350,No,Gaming Lounge,2,40000
+R218,S218,Gaming,Pinnacle Institute,300,Yes,Gaming Lounge,2,40000
+R219,S219,Dance,Zenith Academy,350,No,Main Auditorium,1,50000
+R220,S220,Dance,Pinnacle Institute,100,No,Main Auditorium,1,50000
+R221,S221,Coding,Beacon College of Engg,250,Yes,Tech Lab 1,1,35000
+R222,S222,Dance,Delta Polytechnic,0,No,Main Auditorium,1,50000
+R223,S223,Quiz,Zenith Academy,300,Yes,Seminar Hall,2,25000
+R224,S224,Gaming,Zenith Academy,0,Yes,Gaming Lounge,2,40000
+R225,S225,Dance,Zenith Academy,400,No,Main Auditorium,1,50000
+R226,S226,Dance,Zenith Academy,0,Yes,Main Auditorium,1,50000
+R227,S227,Coding,Pinnacle Institute,0,Yes,Tech Lab 1,1,35000
+R228,S228,Coding,Zenith Academy,300,No,Tech Lab 1,1,35000
+R229,S229,Quiz,Crestview University,50,Yes,Seminar Hall,2,25000
+R230,S230,Gaming,Delta Polytechnic,200,Yes,Gaming Lounge,2,40000
+R231,S231,Coding,Zenith Academy,350,Yes,Tech Lab 1,1,35000
+R232,S232,Dance,Delta Polytechnic,350,No,Main Auditorium,1,50000
+R233,S233,Gaming,Crestview University,100,Yes,Gaming Lounge,2,40000
+R234,S234,Gaming,Crestview University,300,No,Gaming Lounge,2,40000
+R235,S235,Dance,Delta Polytechnic,100,No,Main Auditorium,1,50000
+R236,S236,Coding,Apex Institute of Tech,250,Yes,Tech Lab 1,1,35000
+R237,S237,Dance,Beacon College of Engg,250,Yes,Main Auditorium,1,50000
+R238,S238,Gaming,Apex Institute of Tech,100,Yes,Gaming Lounge,2,40000
+R239,S239,Music,Apex Institute of Tech,300,No,Open Amphitheatre,3,60000
+R240,S240,Music,Pinnacle Institute,100,Yes,Open Amphitheatre,3,60000
+R241,S241,Quiz,Apex Institute of Tech,350,Yes,Seminar Hall,2,25000
+R242,S242,Dance,Zenith Academy,450,Yes,Main Auditorium,1,50000
+R243,S243,Dance,Pinnacle Institute,150,Yes,Main Auditorium,1,50000
+R244,S244,Quiz,Pinnacle Institute,0,Yes,Seminar Hall,2,25000
+R245,S245,Quiz,Crestview University,150,No,Seminar Hall,2,25000
+R246,S246,Quiz,Apex Institute of Tech,300,No,Seminar Hall,2,25000
+R247,S247,Gaming,Crestview University,500,Yes,Gaming Lounge,2,40000
+R248,S248,Dance,Delta Polytechnic,150,Yes,Main Auditorium,1,50000
+R249,S249,Gaming,Beacon College of Engg,250,Yes,Gaming Lounge,2,40000
+R250,S250,Quiz,Pinnacle Institute,400,Yes,Seminar Hall,2,25000
+R251,S251,Dance,Delta Polytechnic,0,No,Main Auditorium,1,50000
+R252,S252,Gaming,Delta Polytechnic,200,Yes,Gaming Lounge,2,40000
+R253,S253,Gaming,Zenith Academy,500,No,Gaming Lounge,2,40000
+R254,S254,Quiz,Beacon College of Engg,300,No,Seminar Hall,2,25000
+R255,S255,Dance,Delta Polytechnic,0,Yes,Main Auditorium,1,50000
+R256,S256,Quiz,Delta Polytechnic,150,No,Seminar Hall,2,25000
+R257,S257,Dance,Beacon College of Engg,250,No,Main Auditorium,1,50000
+R258,S258,Music,Beacon College of Engg,50,No,Open Amphitheatre,3,60000
+R259,S259,Coding,Delta Polytechnic,450,No,Tech Lab 1,1,35000
+R260,S260,Coding,Beacon College of Engg,200,Yes,Tech Lab 1,1,35000
+R261,S261,Coding,Delta Polytechnic,500,Yes,Tech Lab 1,1,35000
+R262,S262,Quiz,Delta Polytechnic,450,No,Seminar Hall,2,25000
+R263,S263,Music,Zenith Academy,0,Yes,Open Amphitheatre,3,60000
+R264,S264,Dance,Apex Institute of Tech,250,Yes,Main Auditorium,1,50000
+R265,S265,Gaming,Delta Polytechnic,250,Yes,Gaming Lounge,2,40000
+R266,S266,Dance,Crestview University,150,Yes,Main Auditorium,1,50000
+R267,S267,Gaming,Pinnacle Institute,350,Yes,Gaming Lounge,2,40000
+R268,S268,Dance,Apex Institute of Tech,150,No,Main Auditorium,1,50000
+R269,S269,Music,Apex Institute of Tech,350,Yes,Open Amphitheatre,3,60000
+R270,S270,Gaming,Apex Institute of Tech,350,Yes,Gaming Lounge,2,40000
+R271,S271,Quiz,Zenith Academy,200,Yes,Seminar Hall,2,25000
+R272,S272,Dance,Delta Polytechnic,150,Yes,Main Auditorium,1,50000
+R273,S273,Dance,Zenith Academy,50,No,Main Auditorium,1,50000
+R274,S274,Gaming,Delta Polytechnic,500,No,Gaming Lounge,2,40000
+R275,S275,Quiz,Zenith Academy,100,No,Seminar Hall,2,25000
+R276,S276,Quiz,Zenith Academy,100,No,Seminar Hall,2,25000
+R277,S277,Music,Pinnacle Institute,150,Yes,Open Amphitheatre,3,60000
+R278,S278,Quiz,Crestview University,150,No,Seminar Hall,2,25000
+R279,S279,Quiz,Zenith Academy,450,Yes,Seminar Hall,2,25000
+R280,S280,Quiz,Pinnacle Institute,500,Yes,Seminar Hall,2,25000
+R281,S281,Coding,Beacon College of Engg,500,Yes,Tech Lab 1,1,35000
+R282,S282,Music,Crestview University,200,Yes,Open Amphitheatre,3,60000
+R283,S283,Dance,Zenith Academy,150,Yes,Main Auditorium,1,50000
+R284,S284,Gaming,Apex Institute of Tech,500,No,Gaming Lounge,2,40000
+R285,S285,Dance,Beacon College of Engg,450,No,Main Auditorium,1,50000
+R286,S286,Music,Beacon College of Engg,350,No,Open Amphitheatre,3,60000
+R287,S287,Gaming,Pinnacle Institute,250,No,Gaming Lounge,2,40000
+R288,S288,Music,Beacon College of Engg,250,Yes,Open Amphitheatre,3,60000
+R289,S289,Quiz,Crestview University,350,No,Seminar Hall,2,25000
+R290,S290,Gaming,Zenith Academy,300,Yes,Gaming Lounge,2,40000
+R291,S291,Quiz,Zenith Academy,450,No,Seminar Hall,2,25000
+R292,S292,Dance,Apex Institute of Tech,500,Yes,Main Auditorium,1,50000
+R293,S293,Dance,Pinnacle Institute,450,Yes,Main Auditorium,1,50000
+R294,S294,Gaming,Apex Institute of Tech,350,No,Gaming Lounge,2,40000
+R295,S295,Gaming,Beacon College of Engg,50,Yes,Gaming Lounge,2,40000
+R296,S296,Music,Apex Institute of Tech,400,Yes,Open Amphitheatre,3,60000
+R297,S297,Music,Crestview University,0,No,Open Amphitheatre,3,60000
+R298,S298,Quiz,Zenith Academy,350,Yes,Seminar Hall,2,25000
+R299,S299,Gaming,Beacon College of Engg,500,No,Gaming Lounge,2,40000
+R300,S300,Dance,Apex Institute of Tech,150,No,Main Auditorium,1,50000
+R301,S301,Music,Pinnacle Institute,150,No,Open Amphitheatre,3,60000
+R302,S302,Music,Crestview University,200,Yes,Open Amphitheatre,3,60000
+R303,S303,Dance,Crestview University,350,Yes,Main Auditorium,1,50000
+R304,S304,Music,Apex Institute of Tech,200,Yes,Open Amphitheatre,3,60000
+R305,S305,Quiz,Zenith Academy,350,No,Seminar Hall,2,25000
+R306,S306,Gaming,Apex Institute of Tech,450,Yes,Gaming Lounge,2,40000
+R307,S307,Dance,Beacon College of Engg,0,No,Main Auditorium,1,50000
+R308,S308,Gaming,Apex Institute of Tech,450,No,Gaming Lounge,2,40000
+R309,S309,Music,Crestview University,400,Yes,Open Amphitheatre,3,60000
+R310,S310,Music,Apex Institute of Tech,250,No,Open Amphitheatre,3,60000
+R311,S311,Dance,Zenith Academy,100,Yes,Main Auditorium,1,50000
+R312,S312,Quiz,Pinnacle Institute,350,Yes,Seminar Hall,2,25000
+R313,S313,Coding,Delta Polytechnic,400,Yes,Tech Lab 1,1,35000
+R314,S314,Dance,Apex Institute of Tech,250,Yes,Main Auditorium,1,50000
+R315,S315,Coding,Zenith Academy,500,Yes,Tech Lab 1,1,35000
+R316,S316,Coding,Zenith Academy,300,No,Tech Lab 1,1,35000
+R317,S317,Quiz,Pinnacle Institute,0,No,Seminar Hall,2,25000
+R318,S318,Coding,Crestview University,200,No,Tech Lab 1,1,35000
+R319,S319,Coding,Zenith Academy,200,Yes,Tech Lab 1,1,35000
+R320,S320,Quiz,Zenith Academy,450,Yes,Seminar Hall,2,25000
+R321,S321,Coding,Zenith Academy,150,Yes,Tech Lab 1,1,35000
+R322,S322,Coding,Zenith Academy,250,No,Tech Lab 1,1,35000
+R323,S323,Coding,Beacon College of Engg,300,Yes,Tech Lab 1,1,35000
+R324,S324,Dance,Beacon College of Engg,400,No,Main Auditorium,1,50000
+R325,S325,Dance,Crestview University,0,No,Main Auditorium,1,50000
+R326,S326,Dance,Apex Institute of Tech,250,Yes,Main Auditorium,1,50000
+R327,S327,Quiz,Zenith Academy,300,Yes,Seminar Hall,2,25000
+R328,S328,Music,Pinnacle Institute,100,No,Open Amphitheatre,3,60000
+R329,S329,Coding,Apex Institute of Tech,350,Yes,Tech Lab 1,1,35000
+R330,S330,Coding,Pinnacle Institute,200,No,Tech Lab 1,1,35000
+R331,S331,Quiz,Apex Institute of Tech,400,Yes,Seminar Hall,2,25000
+R332,S332,Coding,Crestview University,200,Yes,Tech Lab 1,1,35000
+R333,S333,Dance,Zenith Academy,400,No,Main Auditorium,1,50000
+R334,S334,Music,Zenith Academy,450,Yes,Open Amphitheatre,3,60000
+R335,S335,Gaming,Delta Polytechnic,150,No,Gaming Lounge,2,40000
+R336,S336,Coding,Pinnacle Institute,400,Yes,Tech Lab 1,1,35000
+R337,S337,Dance,Apex Institute of Tech,200,No,Main Auditorium,1,50000
+R338,S338,Gaming,Apex Institute of Tech,450,No,Gaming Lounge,2,40000
+R339,S339,Music,Beacon College of Engg,400,Yes,Open Amphitheatre,3,60000
+R340,S340,Gaming,Delta Polytechnic,100,No,Gaming Lounge,2,40000
+R341,S341,Dance,Beacon College of Engg,150,Yes,Main Auditorium,1,50000
+R342,S342,Gaming,Beacon College of Engg,400,Yes,Gaming Lounge,2,40000
+R343,S343,Quiz,Beacon College of Engg,450,Yes,Seminar Hall,2,25000
+R344,S344,Gaming,Pinnacle Institute,500,No,Gaming Lounge,2,40000
+R345,S345,Coding,Pinnacle Institute,250,No,Tech Lab 1,1,35000
+R346,S346,Coding,Crestview University,50,Yes,Tech Lab 1,1,35000
+R347,S347,Quiz,Crestview University,300,Yes,Seminar Hall,2,25000
+R348,S348,Dance,Beacon College of Engg,50,No,Main Auditorium,1,50000
+R349,S349,Coding,Delta Polytechnic,500,Yes,Tech Lab 1,1,35000
+R350,S350,Music,Apex Institute of Tech,50,Yes,Open Amphitheatre,3,60000
+R351,S351,Coding,Pinnacle Institute,500,No,Tech Lab 1,1,35000
+R352,S352,Coding,Delta Polytechnic,0,Yes,Tech Lab 1,1,35000
+R353,S353,Dance,Zenith Academy,500,No,Main Auditorium,1,50000
+R354,S354,Gaming,Pinnacle Institute,500,Yes,Gaming Lounge,2,40000
+R355,S355,Coding,Pinnacle Institute,500,No,Tech Lab 1,1,35000
+R356,S356,Quiz,Crestview University,100,Yes,Seminar Hall,2,25000
+R357,S357,Gaming,Apex Institute of Tech,250,Yes,Gaming Lounge,2,40000
+R358,S358,Music,Apex Institute of Tech,350,No,Open Amphitheatre,3,60000
+R359,S359,Dance,Zenith Academy,400,Yes,Main Auditorium,1,50000
+R360,S360,Music,Zenith Academy,300,No,Open Amphitheatre,3,60000
+R361,S361,Gaming,Pinnacle Institute,150,Yes,Gaming Lounge,2,40000
+R362,S362,Gaming,Beacon College of Engg,250,No,Gaming Lounge,2,40000
+R363,S363,Gaming,Crestview University,200,No,Gaming Lounge,2,40000
+R364,S364,Music,Crestview University,350,No,Open Amphitheatre,3,60000
+R365,S365,Gaming,Pinnacle Institute,0,No,Gaming Lounge,2,40000
+R366,S366,Music,Delta Polytechnic,0,Yes,Open Amphitheatre,3,60000
+R367,S367,Gaming,Beacon College of Engg,500,Yes,Gaming Lounge,2,40000
+R368,S368,Quiz,Pinnacle Institute,250,No,Seminar Hall,2,25000
+R369,S369,Gaming,Beacon College of Engg,450,No,Gaming Lounge,2,40000
+R370,S370,Music,Beacon College of Engg,50,No,Open Amphitheatre,3,60000
+R371,S371,Coding,Beacon College of Engg,200,Yes,Tech Lab 1,1,35000
+R372,S372,Gaming,Pinnacle Institute,0,Yes,Gaming Lounge,2,40000
+R373,S373,Coding,Crestview University,300,Yes,Tech Lab 1,1,35000
+R374,S374,Quiz,Crestview University,0,Yes,Seminar Hall,2,25000
+R375,S375,Dance,Beacon College of Engg,150,No,Main Auditorium,1,50000
+R376,S376,Quiz,Delta Polytechnic,400,No,Seminar Hall,2,25000
+R377,S377,Gaming,Apex Institute of Tech,0,No,Gaming Lounge,2,40000
+R378,S378,Coding,Pinnacle Institute,150,Yes,Tech Lab 1,1,35000
+R379,S379,Coding,Apex Institute of Tech,250,Yes,Tech Lab 1,1,35000
+R380,S380,Music,Delta Polytechnic,250,Yes,Open Amphitheatre,3,60000
+R381,S381,Coding,Pinnacle Institute,350,No,Tech Lab 1,1,35000
+R382,S382,Music,Beacon College of Engg,0,No,Open Amphitheatre,3,60000
+R383,S383,Dance,Crestview University,300,Yes,Main Auditorium,1,50000
+R384,S384,Gaming,Apex Institute of Tech,0,No,Gaming Lounge,2,40000
+R385,S385,Music,Zenith Academy,300,Yes,Open Amphitheatre,3,60000
+R386,S386,Dance,Zenith Academy,100,Yes,Main Auditorium,1,50000
+R387,S387,Coding,Delta Polytechnic,500,No,Tech Lab 1,1,35000
+R388,S388,Coding,Beacon College of Engg,350,Yes,Tech Lab 1,1,35000
+R389,S389,Dance,Apex Institute of Tech,100,No,Main Auditorium,1,50000
+R390,S390,Coding,Beacon College of Engg,0,Yes,Tech Lab 1,1,35000
+R391,S391,Dance,Apex Institute of Tech,350,No,Main Auditorium,1,50000
+R392,S392,Music,Delta Polytechnic,100,No,Open Amphitheatre,3,60000
+R393,S393,Music,Delta Polytechnic,50,No,Open Amphitheatre,3,60000
+R394,S394,Dance,Zenith Academy,0,Yes,Main Auditorium,1,50000
+R395,S395,Music,Beacon College of Engg,100,Yes,Open Amphitheatre,3,60000
+R396,S396,Music,Pinnacle Institute,50,No,Open Amphitheatre,3,60000
+R397,S397,Music,Zenith Academy,50,No,Open Amphitheatre,3,60000
+R398,S398,Quiz,Beacon College of Engg,250,Yes,Seminar Hall,2,25000
+R399,S399,Gaming,Zenith Academy,0,Yes,Gaming Lounge,2,40000
+R400,S400,Coding,Pinnacle Institute,50,Yes,Tech Lab 1,1,35000

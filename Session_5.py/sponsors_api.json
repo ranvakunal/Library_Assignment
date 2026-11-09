@@ -1,0 +1,125 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "sponsor": "TechGlobal Systems",
+      "amount_inr": 250000,
+      "contact": {
+        "city": "Bengaluru",
+        "tier": "Title"
+      }
+    },
+    {
+      "sponsor": "NextGen Cloud Labs",
+      "amount_inr": 180000,
+      "contact": {
+        "city": "Hyderabad",
+        "tier": "Platinum"
+      }
+    },
+    {
+      "sponsor": "ByteCraft Studio",
+      "amount_inr": 120000,
+      "contact": {
+        "city": "Pune",
+        "tier": "Gold"
+      }
+    },
+    {
+      "sponsor": "CyberPulse Networks",
+      "amount_inr": 150000,
+      "contact": {
+        "city": "Mumbai",
+        "tier": "Platinum"
+      }
+    },
+    {
+      "sponsor": "QuantumAI Solutions",
+      "amount_inr": 200000,
+      "contact": {
+        "city": "Bengaluru",
+        "tier": "Title"
+      }
+    },
+    {
+      "sponsor": "InnoWave Fintech",
+      "amount_inr": 90000,
+      "contact": {
+        "city": "Delhi NCR",
+        "tier": "Silver"
+      }
+    },
+    {
+      "sponsor": "Apex Logic Software",
+      "amount_inr": 100000,
+      "contact": {
+        "city": "Chennai",
+        "tier": "Gold"
+      }
+    },
+    {
+      "sponsor": "Hyperion Dynamics",
+      "amount_inr": 75000,
+      "contact": {
+        "city": "Kolkata",
+        "tier": "Silver"
+      }
+    },
+    {
+      "sponsor": "Zenith Microelectronics",
+      "amount_inr": 140000,
+      "contact": {
+        "city": "Ahmedabad",
+        "tier": "Gold"
+      }
+    },
+    {
+      "sponsor": "PixelForge Gaming",
+      "amount_inr": 110000,
+      "contact": {
+        "city": "Bengaluru",
+        "tier": "Gold"
+      }
+    },
+    {
+      "sponsor": "Vortex Media Group",
+      "amount_inr": 60000,
+      "contact": {
+        "city": "Mumbai",
+        "tier": "Bronze"
+      }
+    },
+    {
+      "sponsor": "AlphaRobotics Labs",
+      "amount_inr": 130000,
+      "contact": {
+        "city": "Hyderabad",
+        "tier": "Gold"
+      }
+    },
+    {
+      "sponsor": "Solaris Energy Tech",
+      "amount_inr": 85000,
+      "contact": {
+        "city": "Pune",
+        "tier": "Silver"
+      }
+    },
+    {
+      "sponsor": "NovaStream Interactive",
+      "amount_inr": 70000,
+      "contact": {
+        "city": "Noida",
+        "tier": "Bronze"
+      }
+    },
+    {
+      "sponsor": "CodeSphere Academy",
+      "amount_inr": 50000,
+      "contact": {
+        "city": "Jaipur",
+        "tier": "Bronze"
+      }
+    }
+  ]
+}
